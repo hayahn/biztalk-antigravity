@@ -86,7 +86,7 @@ AI도 사람도 "끝"의 기준이 명확해야 헤매지 않습니다. 기준 �
 - [x] FastAPI 서버가 로컬에서 정상 실행된다 (`uvicorn main:app`)
 - [x] Health Check 기능이 존재해야 한다
 - [x] `POST /api/convert` 엔드포인트가 존재한다
-- [ ] Upstage solar-pro4 API 호출이 정상 작동한다
+- [x] Upstage solar-pro4 API 호출이 정상 작동한다
 - [x] 수신 대상(4종)에 따라 다른 프롬프트가 적용된다
 - [x] CORS 설정이 되어 있어 프론트엔드에서 호출 가능하다
 - [x] `.env` 파일로 API 키를 관리하고, `.gitignore`에 등록되어 있다

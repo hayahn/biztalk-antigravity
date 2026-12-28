@@ -46,20 +46,11 @@
 
 ## 3. 프로젝트 구조
 
-### 현재 상태 (문서 및 설정 단계)
-```text
-biztalk_antigravity/
-├── .agents/
-│   ├── mcp_config.json
-│   └── skills/
-│       ├── frontend-design/
-│       └── karpathy-guidelines/
-├── .env                    # API 키 (조회·출력·커밋 절대 금지)
-├── .gitignore
-├── 개요서_업무말투변환기.md
-├── PRD_업무말투변환기.md
-└── AGENTS.md
-```
+### 현재 상태 (STEP 2 백엔드 구현 완료)
+- `.venv/` 가상환경 생성 및 `backend/requirements.txt` 의존성 설치 완료
+- `backend/` (`main.py`, `routers/convert.py`, `services/tone_converter.py`, `prompts/templates.py`, `models/schemas.py`) 구현 완료
+- `frontend/`(하위 `css/`, `js/`), `plans/` 디렉토리 생성 완료 (프론트엔드 파일은 STEP 3에서 구현 예정)
+- `.gitignore` 및 `.env` 구성 완료 (`.env` 조회·출력·커밋 절대 금지)
 
 ### 목표 구현 구조 (PRD 기준)
 ```text
